@@ -1,0 +1,14 @@
+[package]
+name = "beom"
+version = "0.0.0"
+edition = "2024"
+description = "beom (범): the sandbox runtime of tarae. A placeholder: the runtime is being split out of tarae and nothing here is usable yet."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/tarae-sh/beom"
+homepage = "https://tarae.sh"
+readme = "README.md"
+keywords = ["sandbox", "tarae"]
+categories = ["os"]
+
+# A crate of its own: not a member of any workspace above this folder.
+[workspace]
